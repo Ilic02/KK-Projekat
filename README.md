@@ -6,8 +6,8 @@ i pratećom prezentacijom koja objašnjava algoritam korak po korak.
 
 | Prolaz | Direktorijum | LLVM Pass Manager | Šta radi |
 |---|---|---|---|
-| **Dead Store Elimination (DSE)** | [`DeadStoreElimination/`](./DeadStoreElimination) | Legacy PM (`FunctionPass`) | Uklanja `store` instrukcije čija upisana vrednost se nikad ne pročita, koristeći backward data-flow liveness analizu preko CFG-a. |
 | **Dead Argument Elimination (DAE)** | [`DeadArgumentElimination/`](./DeadArgumentElimination) | New PM (`ModulePass`) | Uklanja neiskorišćene argumente iz potpisa funkcija i prepravlja sva mesta poziva u skladu s tim. |
+| **Dead Store Elimination (DSE)** | [`DeadStoreElimination/`](./DeadStoreElimination) | Legacy PM (`FunctionPass`) | Uklanja `store` instrukcije čija upisana vrednost se nikad ne pročita, koristeći backward data-flow liveness analizu preko CFG-a. |
 
 ---
 
