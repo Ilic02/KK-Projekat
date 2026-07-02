@@ -1,4 +1,4 @@
-# KK-Project — LLVM optimizacioni prolazi
+# Projekat iz predmeta **Konstrukcija kompilatora** — LLVM optimizacioni prolazi
 
 Projekat iz predmeta **Konstrukcija kompilatora**. Sadrži dva samostalna LLVM
 optimizaciona prolaza (pass-a), svaki u svom direktorijumu, sa test primerima
